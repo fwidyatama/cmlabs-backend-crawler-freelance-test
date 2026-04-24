@@ -1,0 +1,60 @@
+{
+  "url": "https://www.sequence.day/",
+  "redirected_from": "https://sequence.day",
+  "status_code": 200,
+  "crawled_at": "2026-04-24T03:24:49Z",
+  "duration_ms": 1624,
+  "metadata": {
+    "title": "Comprehensive Digital Solutions for Your Business | Sequence",
+    "meta_description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+    "canonical": "https://www.sequence.day",
+    "h1": [
+      "Tech Solutions to Elevate Your Business"
+    ],
+    "h2": [
+      "Elevate Your Business by Leveraging Our Solutions and Products",
+      "Sequence Tech Solutions",
+      "Sequence Products \u0026 Tools",
+      "Get Offers from Our Ecosystem"
+    ],
+    "open_graph": {
+      "og:description": "Get customized, high-quality technology solutions supported by a team of experts. Digital transformation of your business with Sequence.",
+      "og:image": "https://www.sequence.day/assets/sequence-main-banner.png",
+      "og:title": "Comprehensive Digital Solutions for Your Business | Sequence"
+    },
+    "robots": "index, follow",
+    "lang": "en",
+    "time_to_first_byte_ms": 758,
+    "time_to_dom_loaded_ms": 758,
+    "time_to_network_idle_ms": 812
+  },
+  "links": [
+    "https://www.sequence.day/",
+    "https://www.sequence.day/blogs",
+    "https://www.sequence.day/products/stat/pricing",
+    "https://www.sequence.day/contact-us",
+    "https://www.sequence.day/solutions/software-development/web-app-development",
+    "https://www.sequence.day/solutions/software-development/website-development",
+    "https://www.sequence.day/solutions/software-development/mobile-development",
+    "https://www.sequence.day/solutions/software-development/landing-page-development",
+    "https://www.sequence.day/solutions/software-development/uiux-design",
+    "https://www.sequence.day/solutions/software-development/desktop-development",
+    "https://www.sequence.day/solutions/software-development/cms-development",
+    "https://www.sequence.day/products/stat/seo-project",
+    "https://www.sequence.day/products/stat/keyword-rank-tracker",
+    "https://www.sequence.day/products/stat/competitive-landscape",
+    "https://www.sequence.day/products/stat/keyword-discovery",
+    "https://www.sequence.day/products/stat/site-audit",
+    "https://www.sequence.day/products/stat/search-stats",
+    "https://www.sequence.day/solutions/software-development",
+    "https://www.sequence.day/solutions/technical-consultancies",
+    "https://www.sequence.day/solutions/quality-control-and-maintenance",
+    "https://www.sequence.day/products/stat",
+    "https://www.sequence.day/about",
+    "https://www.sequence.day/terms-and-conditions",
+    "https://www.sequence.day/privacy-policy"
+  ],
+  "warnings": [
+    "canonical_mismatch"
+  ]
+}

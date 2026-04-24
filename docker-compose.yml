@@ -1,0 +1,11 @@
+services:
+  crawler:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./output:/app/output
+    environment:
+      PORT: "8080"
+      OUTPUT_DIR: /app/output
+      MAX_CONCURRENT: "3"

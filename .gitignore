@@ -1,0 +1,7 @@
+bin/
+.server.pid
+*.log
+/tmp/
+.idea/
+.vscode/
+.env
